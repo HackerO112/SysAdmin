@@ -132,3 +132,18 @@ We want to build the biggest library of free tools. Found something cool?
 4.  Submit a **Pull Request**!
 
 <p align="center">Created with ❤️ by the Open Source Community</p>
+
+---
+
+## 🆓 Free alternatives to paid tools
+
+Dev-Nexus is a free library of free alternatives. This table maps the paid products its lists replace to the free tools included in this repository:
+
+| Paid tool | What people pay for | Free alternative listed in Dev-Nexus |
+| :--- | :--- | :--- |
+| **ChatGPT Plus / Midjourney** | Monthly AI chat and image-generation subscriptions | **Ollama**, **GPT4All**, **Hugging Face** and **Fooocus** for local AI |
+| **YouTube Premium** | Ad-free YouTube subscription | **ReVanced Manager** for an ad-free Android experience |
+| **Commercial VPN subscription** | Monthly VPN service | **ProtonVPN** free tier and **Tor Browser** |
+| **Play Store paid apps** | Paid app purchases and store lock-in | **F-Droid** and **Aurora Store** |
+| **Paid learning platforms** | Course subscriptions | **freeCodeCamp**, **GitHub Student Pack** and free public APIs |
+| **Paid security and OSINT tools** | Commercial network and research tools | **Nmap**, **Metasploit**, **uBlock Origin** and **OSINT Framework** |
