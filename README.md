@@ -1,6 +1,6 @@
 <img src=".github/readme-cover.svg" width="100%" alt="Dev-Nexus — Find a tool for the job." />
 
-[AI tools](#guide-1)　·　[Termux & Linux](#guide-2)　·　[Dev Student Pack](#guide-3)
+[Visual tour](#tour)　·　[AI tools](#guide-1)　·　[Termux & Linux](#guide-2)　·　[Dev Student Pack](#guide-3)
 
 # Dev-Nexus
 
@@ -12,6 +12,18 @@ Explore local AI tools, Android utilities, Linux resources and student learning 
 <sub>I used AI to help curate and organize this directory. The linked tools belong to their respective creators.</sub>
 
 ---
+
+<a name="tour"></a>
+
+## Browse the directory
+
+<a href=".github/walkthrough.jpg"><img src=".github/walkthrough.jpg" width="100%" alt="Expanded AI category showing tool names, descriptions, categories and provider links." /></a>
+
+<sub>Local rendering of the resource tables from this README.</sub>
+
+1. Choose a category in the navigation above.
+2. Expand the list and compare the descriptions and categories.
+3. Select **View** to check current features and terms on the provider’s site.
 
 <a name="guide-1"></a>
 
