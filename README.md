@@ -1,30 +1,21 @@
-<div align="center">
+<img src=".github/readme-cover.svg" width="100%" alt="Dev-Nexus — Find a tool for the job." />
 
-<img src="https://img.icons8.com/fluency/96/source-code.png" alt="Dev-Nexus Logo" width="100"/>
+[AI tools](#guide-1)　·　[Termux & Linux](#guide-2)　·　[Dev Student Pack](#guide-3)
 
-# Dev-Nexus: The Ultimate Free Resource Library
+# Dev-Nexus
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=3366CC&center=true&vCenter=true&width=500&lines=For+Developers%2C+Students%2C+and+Power+Users;Free+Tools.+Obscure+Resources.+No+BS.;The+Only+Bookmark+You+Need." alt="Typing SVG" /></a>
+Explore local AI tools, Android utilities, Linux resources and student learning platforms. Each entry links to the provider so you can check current requirements and free-tier limits.
 
----
+> **Find a starting point**  
+> Look for Ollama to explore local models, F-Droid for Android apps or freeCodeCamp for guided practice.
 
-[![AI Tools](https://img.shields.io/badge/🤖_AI_Tools-000000?style=for-the-badge&logo=openai&logoColor=white)](#ai-powerhouse)
-[![Android Mods](https://img.shields.io/badge/📱_Android_Mods-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#android-god-mode)
-[![Termux](https://img.shields.io/badge/💻_Termux-000000?style=for-the-badge&logo=gnubash&logoColor=white)](#termux--linux)
-[![Edu Resources](https://img.shields.io/badge/📚_Edu_Resources-FF9900?style=for-the-badge&logo=udemy&logoColor=white)](#dev-student-pack)
-[![Privacy](https://img.shields.io/badge/🔐_Privacy-0055FF?style=for-the-badge&logo=tor-browser&logoColor=white)](#privacy--security)
-
-<br>
-
-</div>
-
-## 🌌 Overview
-
-**Dev-Nexus** is a curated "Devs Platform" designed to be the ultimate cheat sheet for free alternatives to paid software, hidden power-user tools, and essential learning resources. Stop searching Google; the best tools are right here.
+<sub>I used AI to help curate and organize this directory. The linked tools belong to their respective creators.</sub>
 
 ---
 
-### 🧠 AI Powerhouse
+<a name="guide-1"></a>
+
+## 🧠 AI Powerhouse
 <details>
 <summary><b>Click to Expand: Free LLMs, Generators & Runtimes</b></summary>
 <br>
@@ -41,7 +32,7 @@
 
 ---
 
-### 🤖 Android God Mode
+## 🤖 Android God Mode
 <details>
 <summary><b>Click to Expand: Root, Mods & Custom ROMs</b></summary>
 <br>
@@ -58,7 +49,9 @@
 
 ---
 
-### 💻 Termux & Linux
+<a name="guide-2"></a>
+
+## 💻 Termux & Linux
 <details>
 <summary><b>Click to Expand: Hacking Tools & Scripts</b></summary>
 <br>
@@ -75,7 +68,9 @@
 
 ---
 
-### 🎓 Dev Student Pack
+<a name="guide-3"></a>
+
+## 🎓 Dev Student Pack
 <details>
 <summary><b>Click to Expand: Free Hosting, APIs & Benefits</b></summary>
 <br>
@@ -92,7 +87,7 @@
 
 ---
 
-### 🔐 Privacy & Security
+## 🔐 Privacy & Security
 <details>
 <summary><b>Click to Expand: VPNs, Blockers & OSINT</b></summary>
 <br>
@@ -112,7 +107,7 @@
 
 <div align="center">
 
-### 📊 Project Analytics
+## 📊 Project Analytics
 
 ![Visitor Count](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FYourUsername%2FDev-Nexus&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=visitors&edge_flat=false)
 <br>
@@ -122,7 +117,7 @@
 
 ---
 
-### 🤝 How to Contribute
+## 🤝 How to Contribute
 
 We want to build the biggest library of free tools. Found something cool?
 
